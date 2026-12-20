@@ -1,5 +1,5 @@
 {
-  "version": 5.1,
+  "version": 5.2,
   "appScriptID": "AKfycbz3g9WCrdUMh-6gwrBXqH3UG48nhy6gxIvYW43Abd6aHTpuIuQuNUDkcyh-mXLJNzpY8g",
   "orginalData": [
     {
@@ -16180,17 +16180,15 @@
     },
     {
       "id": "1X-dFAWI12TemkQT4Fn5JOvU_FbBMMfxf",
+      "shortId": "EX1401",
       "title": "cold pack instructions",
-      "language": "Ara",
-      "url": "https://drive.google.com/file/d/1X-dFAWI12TemkQT4Fn5JOvU_FbBMMfxf/view?usp=drive_link",
-      "lastUpdate": "2026-04-10T06:09:52.000Z",
       "directory": "./exercises/11-Tools/015-cold_pack_instructions.pdf",
+      "docType": "ARA",
       "category": "Tools",
-      "bigimgs": [],
-      "qrcode": ,
-      "thumbimgs": [],
-      "tags": ["Others Tools", "Cold packs instructions"],
-      "bilang": false
+      "fileType": "PDF",
+      "bodyPart": [],
+      "similarID": [],
+      "tags": ["Others Tools", "Cold packs instructions", "cold pack"]
     },
     {
       "id": "1A-W74txRnltk8au_coc1S57QQ_7QYL9T",
@@ -16864,17 +16862,6 @@
       "pdfBtnSitting": "showPdfBtn",
       "tutorialSitting": "showTutorial",
       "PDFnputJOSN": "PDF"
-    },
-    "usageData": [
-      {
-        "id": "2026",
-        "usedCards": {},
-        "massegeSent": 0,
-        "cardsWithNewTags": [],
-        "usedFavoritesTimes": 0,
-        "usedCollectionsTimes": 0,
-        "sentTitle": 0
-      }
-    ]
+    }
   }
 }
